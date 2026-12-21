@@ -2,190 +2,119 @@
 <html lang="th">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ตรวจคำตอบ O-NET ป.6 | บทที่ 6</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ทบทวนข้อสอบ O-NET ป.6 บทที่ 5</title>
 <style>
-:root{color-scheme:light;--ink:#182745;--muted:#52617d;--line:#dee5f2;--navy:#172c54;--blue:#304fa3;--paper:#fff;--pass:#13603c;--pass-bg:#e7f7ee;--fail:#9f2936;--fail-bg:#fff0f1;--round:20px}
-*{box-sizing:border-box}body{margin:0;background:#f2f5fb;color:var(--ink);font-family:"Noto Sans Thai",Tahoma,system-ui,sans-serif;line-height:1.6}button,input{font:inherit}button{cursor:pointer}a{color:var(--blue)}[hidden]{display:none!important}.wrap{max-width:1120px;margin:auto;padding:24px clamp(14px,4vw,44px) 52px}
-.hero{background:var(--navy);color:white;border-bottom:4px solid #6987db}.hero .wrap{padding-top:30px;padding-bottom:29px}.eyebrow{font-size:.84rem;letter-spacing:.03em;color:#d5e0ff;margin:0}.hero h1{font-size:clamp(1.48rem,4vw,2.65rem);margin:.2em 0 .12em;line-height:1.25}.hero p:last-child{margin:0;color:#e2e9ff}
-h2,h3,p{overflow-wrap:anywhere}h2{margin:0;font-size:clamp(1.2rem,3vw,1.75rem)}h3{margin:0;font-size:1.08rem}.sub,.muted{color:var(--muted)}.sub{margin:.25rem 0 1rem}.panel{background:white;border:1px solid var(--line);border-radius:var(--round);overflow:hidden}.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between;padding:17px 18px}.search{flex:1 1 225px;max-width:350px}.search label{display:block;font-size:.85rem;font-weight:700;margin-bottom:5px}input{width:100%;padding:8px 12px;border-radius:10px;border:1px solid #b7c5e2;color:var(--ink)}
-table{width:100%;border-collapse:collapse;table-layout:fixed;font-variant-numeric:tabular-nums}th,td{padding:10px 8px;text-align:center;border-top:1px solid var(--line);overflow-wrap:anywhere}th{background:#edf2fc;font-size:.88rem;line-height:1.35}th:first-child,td:first-child{text-align:left;padding-left:17px;width:42%}.name{font:inherit;text-align:left;color:#24459b;background:none;border:0;padding:4px 0;font-weight:700;line-height:1.4}.name:hover{text-decoration:underline}td:last-child{font-weight:800}.absent{font-size:.8em;color:var(--muted)}.head-note{display:block;font-size:.78rem;font-weight:500;color:var(--muted);margin-top:4px}.empty{text-align:center!important;padding:20px!important}
-.back{background:#fff;border:1px solid #b8c8e9;color:var(--blue);border-radius:10px;padding:7px 12px;font-weight:700;margin-bottom:14px}.profile{padding:clamp(14px,3vw,24px)}.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:15px}.metric{border-radius:11px;background:#eef3fe;padding:10px;color:var(--muted);font-size:.85rem}.metric b{display:block;font-size:clamp(1.02rem,3vw,1.4rem);color:var(--ink);font-variant-numeric:tabular-nums}.selector{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:17px 0 10px}.selector button{border-radius:99px;border:1px solid #b9c9eb;background:#fff;color:var(--navy);padding:6px 12px;font-weight:700}.selector button[aria-pressed="true"]{background:var(--navy);color:white;border-color:var(--navy)}.jump{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 16px}.jump a{display:grid;place-items:center;min-width:34px;min-height:34px;border-radius:9px;text-decoration:none;font-weight:700;background:#e8edf7;color:var(--navy)}.jump .good{background:var(--pass-bg);color:var(--pass)}.jump .bad{background:var(--fail-bg);color:var(--fail)}
-.question{background:white;border:1px solid var(--line);border-left:4px solid #8999b7;border-radius:14px;margin:0 0 12px;padding:clamp(12px,3vw,20px);scroll-margin-top:12px}.question.good{border-left-color:#339967}.question.bad{border-left-color:#d45964}.qhead{display:flex;justify-content:space-between;gap:8px;align-items:start;flex-wrap:wrap}.status{padding:3px 9px;border-radius:99px;background:#e9edf7;color:#425271;font-weight:700;font-size:.84rem}.status.good{background:var(--pass-bg);color:var(--pass)}.status.bad{background:var(--fail-bg);color:var(--fail)}.stem{margin:.55em 0 .75em;font-weight:600}.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;list-style:none;padding:0;margin:0 0 12px}.option{border-radius:9px;background:#f3f6fc;padding:7px 10px}.option.good{background:var(--pass-bg);color:var(--pass)}.option.bad{background:var(--fail-bg);color:var(--fail)}.option small{display:block;font-weight:700}.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:12px 0}.answers div{background:#f0f4fb;padding:8px 10px;border-radius:9px}.answers span{display:block;font-size:.81rem;color:var(--muted)}details{margin-top:8px;border-top:1px solid var(--line);padding-top:9px}summary{color:var(--blue);font-weight:750;cursor:pointer;width:fit-content}details p{margin:.5em 0}ol{padding-inline-start:1.6em;margin:.5em 0}.route{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;padding:12px;border:1px solid var(--line);border-radius:10px;margin-bottom:12px}.route b{background:#eef3fb;padding:5px 9px;border-radius:7px}.route span{color:var(--muted);font-size:.82rem}.foot{margin-top:19px;color:var(--muted);font-size:.85rem}:focus-visible{outline:3px solid #5c79dd;outline-offset:3px}
-@media(max-width:560px){.toolbar{padding:12px}.wrap{padding-inline:10px}th,td{padding:8px 3px}th:first-child,td:first-child{padding-left:7px;width:38%}th{font-size:.75rem}.head-note{font-size:.68rem}.name,td{font-size:.82rem}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.options{gap:5px}.option{padding:6px}.hero .wrap{padding-top:22px;padding-bottom:20px}}
-.data-panel{overflow:auto;margin:0 0 12px;border:1px solid var(--line);border-radius:10px}.data-table th:first-child,.data-table td:first-child{width:31%;padding-left:8px}.data-table th,.data-table td{font-size:clamp(.72rem,2.8vw,.95rem);padding:7px 4px}.data-table thead th{border-top:0}.data-table tbody th{background:#f3f6fc}
+:root{color-scheme:light;--ink:#242034;--muted:#5e566f;--plum:#44236a;--purple:#6f4195;--line:#e6deef;--bg:#f8f5fb;--green:#196546;--red:#9a283c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 "Noto Sans Thai",Tahoma,system-ui,sans-serif}h1,h2,h3,p{margin:0}button,input,summary{font:inherit}button,summary{cursor:pointer}button{color:var(--plum)}:focus-visible{outline:3px solid #8b54b2;outline-offset:3px}[hidden]{display:none!important}
+.wrap{width:min(1040px,100%);margin:auto;padding-inline:clamp(15px,4vw,36px)}header{color:white;background:#35204d;border-bottom:5px solid #cb95b1;padding:30px 0}header p{color:#eed7ff}h1{font-size:clamp(1.4rem,4vw,2.4rem);line-height:1.38}main{padding-block:24px 45px}.panel,.card{background:white;border:1px solid var(--line);border-radius:14px;padding:clamp(13px,3vw,22px)}.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.bar label{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.bar input{min-width:0;max-width:100%;padding:7px 10px;border:1px solid #ab9ab9;border-radius:8px;color:var(--ink)}.hint{color:var(--muted);margin-block:6px 14px}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}table{width:100%;border-collapse:collapse;min-width:540px}th,td{padding:9px 11px;text-align:center;border-bottom:1px solid var(--line)}th{background:var(--plum);color:white;line-height:1.35}th:first-child,td:first-child{text-align:left}tbody tr:nth-child(even){background:#faf7fd}tbody tr:last-child td{border-bottom:0}.student{display:inline-block;text-align:left;background:transparent;border:0;padding:3px 0;font-weight:700;text-decoration:underline;text-underline-offset:3px}.marks{font-weight:700}.back{background:#f4ecfa;border:1px solid #ccb6dd;border-radius:9px;padding:6px 10px;margin-bottom:12px}.cards{display:grid;gap:12px;margin-top:14px}.card{border-inline-start:5px solid #afb0bc}.card.correct{border-inline-start-color:#449775}.card.wrong{border-inline-start-color:#c85369}.tag{font-weight:700;padding:2px 10px;border-radius:20px;color:#555260;background:#efedf3}.correct .tag{color:var(--green);background:#e3f4eb}.wrong .tag{color:var(--red);background:#fbe7ea}.prompt{margin-top:8px;font-weight:650}.choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(103px,1fr));gap:6px;list-style:none;padding:0;margin:10px 0}.choice{background:#f5f2f8;border-radius:7px;padding:5px 9px}.choice.answer{background:#e3f4eb;color:var(--green);font-weight:700}.choice.incorrect{background:#fbe7ea;color:var(--red);font-weight:700}.comparison{display:flex;flex-wrap:wrap;gap:6px 22px;margin-block:10px;color:var(--muted)}details{border-top:1px solid var(--line);padding-top:7px}summary{color:var(--plum);font-weight:700}ol{padding-inline-start:26px}.overview{margin-top:4px;color:var(--muted)}
 </style>
 </head>
 <body>
-<header class="hero"><div class="wrap">
-  <p class="eyebrow">โรงเรียนบ้านโคกเมือง · O-NET พิชิต 100 · คณิตศาสตร์ ป.6</p>
-  <h1>ตรวจคำตอบบทที่ 6</h1>
-  <p>แบบรูปและเวลา · ชุดที่ 1 · 18 ธันวาคม 2569</p>
-</div></header>
+<header><div class="wrap"><p>O-NET คณิตศาสตร์ · ป.6 · ชุดที่ 1</p><h1>บทที่ 5 ร้อยละ กำไร ขาดทุน และส่วนลด</h1></div></header>
 <main class="wrap">
-  <section id="class-view" aria-labelledby="class-title">
-    <h2 id="class-title">ผลสอบรายคน</h2>
-    <p class="sub">กดที่ชื่อเพื่อดูโจทย์ คำตอบที่ส่ง และแนวคิดทีละข้อ</p>
-    <div class="panel">
-      <div class="toolbar">
-        <div class="search"><label for="search">ค้นหาชื่อหรือเลขที่</label><input id="search" type="search" autocomplete="off" placeholder="พิมพ์ชื่อหรือเลขที่"></div>
-        <span id="count" class="muted" aria-live="polite"></span>
-      </div>
-      <table>
-        <thead><tr><th scope="col">ชื่อ–สกุล</th><th scope="col">ข้อกาถูก<span class="head-note">เต็ม 11</span></th><th scope="col">ข้อเขียนถูก<span class="head-note">เต็ม 4</span></th><th scope="col">รวมถูก<span class="head-note">เต็ม 15</span></th><th scope="col">คะแนน<span class="head-note">เต็ม 100</span></th></tr></thead>
-        <tbody id="rows"></tbody>
-      </table>
-    </div>
-  </section>
-  <section id="review-view" aria-labelledby="student-title" hidden>
-    <button id="back" class="back" type="button">← กลับตารางคะแนน</button>
-    <div class="panel profile">
-      <p id="student-no" class="eyebrow muted"></p>
-      <h2 id="student-title" tabindex="-1"></h2>
-      <div id="metrics" class="metrics"></div>
-    </div>
-    <div class="selector" aria-label="กรองข้อสอบ" id="filters">
-      <button type="button" data-filter="all" aria-pressed="true">ทุกข้อ</button>
-      <button type="button" data-filter="good" aria-pressed="false">ตอบถูก</button>
-      <button type="button" data-filter="bad" aria-pressed="false">ตอบผิด / เว้นว่าง</button>
-    </div>
-    <nav class="jump" id="jump" aria-label="ไปยังข้อสอบ"></nav>
-    <div id="questions"></div>
-  </section>
-  <p class="foot">ข้อ 1–11 ข้อละ 6.50 คะแนน · ข้อ 12–15 ข้อละ 7.125 คะแนน · ปัดเป็นทศนิยมสองตำแหน่งเมื่อรวมคะแนนแล้ว</p>
+<section id="home" class="panel" aria-labelledby="home-title">
+<div class="bar"><h2 id="home-title">ผลการทำข้อสอบ</h2><label>ค้นหาชื่อ <input id="search" type="search" autocomplete="off"></label></div>
+<p class="hint">กดที่ชื่อเพื่อเปิดดูคำตอบและแนวคิดรายข้อ</p>
+<div class="table-wrap" tabindex="0" aria-label="ตารางผลการทำข้อสอบ"><table>
+<thead><tr><th scope="col">ชื่อ – สกุล</th><th scope="col">ข้อกาถูก<br>เต็ม 11</th><th scope="col">ข้อเขียนถูก<br>เต็ม 4</th><th scope="col">รวมถูก<br>เต็ม 15</th><th scope="col">คะแนน<br>เต็ม 100</th></tr></thead>
+<tbody id="roster"></tbody></table></div>
+</section>
+<section id="review" hidden aria-labelledby="person">
+<div class="panel"><button id="back" class="back" type="button">← กลับไปที่รายชื่อ</button><h2 id="person" tabindex="-1"></h2><p id="overview" class="overview"></p></div>
+<div id="cards" class="cards"></div>
+</section>
 </main>
-<noscript><p>เปิด JavaScript ในเบราว์เซอร์เพื่อดูผลสอบรายข้อ</p></noscript>
-<script type="application/json" id="data">{"questions":[{"n":1,"t":"แม่ค้าบันทึกจำนวนไข่ไก่และไข่เป็ดในตะกร้าในแต่ละวัน จากตาราง ถ้าจำนวนเปลี่ยนแปลงคงที่ทุกวัน ในวันที่ 8 ไข่ไก่ และไข่เป็ด จะมีจำนวนเท่าใดตามลำดับ","opts":["60 และ 32","68 และ 41","68 และ 32","76 และ 23"],"hint":"จากลำดับที่ 1 ถึงลำดับที่ถาม มีกี่ช่วงที่จำนวนเปลี่ยนแปลง","steps":["นับจำนวนช่วงจากลำดับที่ 1 ไปยังลำดับที่ถาม 8 − 1 = 7 ช่วง","ไข่ไก่ เพิ่มทีละ 8 ฟอง 12 + 7 × 8 = 68 ฟอง","ไข่เป็ด ลดทีละ 9 ฟอง 95 − 7 × 9 = 32 ฟอง"],"result":"ตัวเลือก 3 • 68 และ 32","answer":3,"weight":6500,"table":[["วันที่","1","2","3","4","…"],["ไข่ไก่ (ฟอง)","12","20","28","36","…"],["ไข่เป็ด (ฟอง)","95","86","77","68","…"]]},{"n":2,"t":"กล่องใบหนึ่งมีลูกปัด 136 เม็ด ขวัญหยิบลูกปัดออกครั้งละเท่า ๆ กัน หลังหยิบครั้งที่ 1 เหลือ 125 เม็ด หลังหยิบครั้ง ที่ 2 เหลือ 114 เม็ด ถ้าทำเช่นนี้ต่อไป หลังหยิบครั้งที่ 7 จะเหลือลูกปัดกี่เม็ด","opts":["59","48","77","70"],"hint":"จำนวนก่อนหยิบครั้งแรกนับเป็นครั้งที่ 0 หรือครั้งที่ 1","steps":["หาจำนวนที่หยิบออกแต่ละครั้ง 136 − 125 = 11 เม็ด","หยิบออกทั้งหมด 7 ครั้ง 11 × 7 = 77 เม็ด","หาจำนวนที่เหลือในกล่อง 136 − 77 = 59 เม็ด"],"result":"ตัวเลือก 1 • 59","answer":1,"weight":6500,"table":null},{"n":3,"t":"เดิมมีส้มอยู่ในตะกร้าจำนวนหนึ่ง นิดใส่ส้มเพิ่มครั้งละเท่า ๆ กัน หลังใส่ครั้งที่ 5 มี 34 ลูก ครั้งที่ 6 มี 39 ลูก และครั้งที่ 7 มี 44 ลูก ก่อนใส่ครั้งแรกมีส้มกี่ลูก","opts":["14","19","29","9"],"hint":"ก่อนเติมครั้งแรกคือครั้งที่ 0 ต้องย้อนจากจุดที่ทราบกี่ครั้ง","steps":["หาจำนวนที่เติมแต่ละครั้ง 39 − 34 = 5 ลูก","ย้อนกลับจากหลังเติมครั้งที่ 5 ถึงก่อนครั้งแรก 34 − 5 × 5 = 9 ลูก"],"result":"ตัวเลือก 4 • 9","answer":4,"weight":6500,"table":null},{"n":4,"t":"จากแบบรูปของจำนวน 5, 9, 13, 17, 21, … ข้อใดสรุปถูกต้อง","opts":["จำนวนที่ 6 คือ 29","จำนวนที่ 12 คือ 49","จำนวนที่ 9 คือ 33","จำนวนที่ 8 คือ 5 + (4 × 8)"],"hint":"จากจำนวนแรกถึงจำนวนที่ n ต้องเพิ่มกี่ช่วง จึงจะตรวจได้ทีละข้อความ","steps":["หาผลต่างของจำนวนที่อยู่ติดกัน 9 − 5 = 4","จำนวนที่ n หาได้จากจำนวนแรกบวกผลต่างตามจำนวนช่วง 5 + (n − 1) × 4","คำนวณจำนวนที่ 12 5 + (12 − 1) × 4 = 49"],"result":"ตัวเลือก 2 • จำนวนที่ 12 คือ 49","answer":2,"weight":6500,"table":null},{"n":5,"t":"พลอยเริ่มทำงานโดยได้รับเงินเดือนเดือนละ 12,800 บาท และเบี้ยเลี้ยงเดือนแรก 1,100 บาท เบี้ยเลี้ยงเพิ่มขึ้นทุก เดือน เดือนละ 240 บาท โดยเงินเดือนเท่าเดิม สิ้นเดือนที่ 8 พลอยจะได้รับเงินเดือนรวมกับเบี้ยเลี้ยงของเดือนนั้นกี่ บาท","opts":["15,820","15,580","14,480","15,340"],"hint":"โจทย์ถามเงินของเดือนที่ระบุหรือเงินสะสมตั้งแต่เดือนแรก","steps":["เบี้ยเลี้ยงเปลี่ยนแปลงจากเดือนแรกกี่ครั้ง 8 − 1 = 7 ครั้ง","หาเบี้ยเลี้ยงของเดือนที่ถาม 1,100 + 7 × 240 = 2,780 บาท","รวมเงินเดือนกับเบี้ยเลี้ยงของเดือนนั้น 12,800 + 2,780 = 15,580 บาท"],"result":"ตัวเลือก 2 • 15,580","answer":2,"weight":6500,"table":null},{"n":6,"t":"แก้วและตาลออกเดินทางไปสถานที่เดียวกันพร้อมกันเวลา 09.00 น. โดยแก้วถึงเวลา 11.25 น. ส่วนตาลถึงเวลา 12.40 น. ข้อใดสรุปเกี่ยวกับเวลาที่ใช้เดินทางได้ถูกต้อง","opts":["แก้วใช้เวลามากกว่าตาล 75 นาที","รวม 305 นาที","ตาลใช้เวลามากกว่าแก้ว 1 ชม. 15 นาที","รวม 425 นาที"],"hint":"เวลาออกเดินทางตรงกัน ให้เปรียบเทียบระยะเวลาเดินทางของทั้งสองคน","steps":["หาเวลาที่แก้วใช้เดินทาง 11.25 น. − 09.00 น. = 2 ชั่วโมง 25 นาที = 145 นาที","หาเวลาที่ตาลใช้เดินทาง 12.40 น. − 09.00 น. = 3 ชั่วโมง 40 นาที = 220 นาที","เปรียบเทียบเวลาที่ใช้เดินทาง 220 − 145 = 75 นาที = 1 ชั่วโมง 15 นาที"],"result":"ตัวเลือก 3 • ตาลใช้เวลามากกว่าแก้ว 1 ชม. 15 นาที","answer":3,"weight":6500,"table":null},{"n":7,"t":"นักเรียนไปเที่ยวชายหาด โดยทำกิจกรรมต่อเนื่องกันดังนี้ เล่นน้ำ 1 ชั่วโมง 15 นาที ก่อปราสาททราย 1 ชั่วโมง 25 นาที พักรับประทานอาหาร 45 นาที เล่นวอลเลย์บอล 1 ชั่วโมง ถ้าต้องทำกิจกรรมทั้งหมดให้เสร็จไม่เกินเวลา 16.00 น. ควรเริ่มกิจกรรมแรกอย่างช้าที่สุดเวลาใด","opts":["10.35 น.","12.35 น.","12.20 น.","11.35 น."],"hint":"ต้องทำให้เสร็จตามเวลาที่กำหนด จึงควรบวกช่วงเวลาก่อนหรือเริ่มนับถอยหลังทันที","steps":["แปลงช่วงเวลาของทุกกิจกรรมเป็นนาทีแล้วรวม 75 + 85 + 45 + 60 = 265 นาที = 4 ชั่วโมง 25 นาที","ย้อนจากเวลาที่ต้องเสร็จด้วยเวลารวม 16.00 น. − 4 ชั่วโมง 25 นาที = 11.35 น."],"result":"ตัวเลือก 4 • 11.35 น.","answer":4,"weight":6500,"table":null},{"n":8,"t":"กลุ่มเพื่อนวางแผนเที่ยวในเมือง โดยทำกิจกรรมต่อเนื่องกันดังนี้ ชมสวน 1 ชั่วโมง 40 นาที ชมพิพิธภัณฑ์ 1 ชั่วโมง 50 นาที ซื้อของ 40 นาที ชมการแสดง 1 ชั่วโมง 5 นาที ถ้าต้องทำกิจกรรมทั้งหมดให้เสร็จไม่เกินเวลา 17.10 น. ควร เริ่มกิจกรรมแรกอย่างช้าที่สุดเวลาใด","opts":["11.55 น.","10.55 น.","13.00 น.","12.35 น."],"hint":"ต้องทำให้เสร็จตามเวลาที่กำหนด จึงควรบวกช่วงเวลาก่อนหรือเริ่มนับถอยหลังทันที","steps":["แปลงช่วงเวลาของทุกกิจกรรมเป็นนาทีแล้วรวม 100 + 110 + 40 + 65 = 315 นาที = 5 ชั่วโมง 15 นาที","ย้อนจากเวลาที่ต้องเสร็จด้วยเวลารวม 17.10 น. − 5 ชั่วโมง 15 นาที = 11.55 น."],"result":"ตัวเลือก 1 • 11.55 น.","answer":1,"weight":6500,"table":null},{"n":9,"t":"ครอบครัวของทรายออกจากบ้านเวลา 09.25 น. ใช้เวลาเดินทางไปถึงโรงภาพยนตร์ 2 ชั่วโมง 35 นาที ถ้าภาพยนตร์ เริ่มเวลา 13.30 น. จะไปถึงโรงภาพยนตร์ก่อนเวลาเริ่มภาพยนตร์นานเท่าใด","opts":["1 ชั่วโมง 40 นาที","2 ชั่วโมง 30 นาที","1 ชั่วโมง 30 นาที","1 ชั่วโมง 20 นาที"],"hint":"ต้องหาเวลาที่ไปถึงจริงก่อน แล้วค่อยเปรียบเทียบกับเวลาเริ่ม","steps":["หาเวลาที่เดินทางไปถึง 09.25 น. + 2 ชั่วโมง 35 นาที = 12.00 น.","หาเวลาที่ไปถึงก่อนเวลานัด 13.30 น. − 12.00 น. = 90 นาที = 1 ชั่วโมง 30 นาที"],"result":"ตัวเลือก 3 • 1 ชั่วโมง 30 นาที","answer":3,"weight":6500,"table":null},{"n":10,"t":"นักเรียนชั้นประถมศึกษาปีที่ 6 จำนวน 4 คนบันทึกเวลาที่ใช้ทำกิจกรรมของตนเองไว้ดังนี้ ใครใช้เวลาน้อยที่สุด","opts":["ฟ้า 73 นาที 15 วินาที","เมฆ 73 นาที","ฝน 1 ชม. 14 นาที","ดาว 4,381 วินาที"],"hint":"ถ้าต่างกันเพียง 1 วินาที ควรใช้หน่วยใดเปรียบเทียบ","steps":["แปลงเวลาของฟ้าและฝนเป็นวินาที 73 × 60 + 15 = 4,395 และ 74 × 60 = 4,440","แปลงเวลาของเมฆ และอ่านเวลาของดาว 73 × 60 = 4,380 และ 4,381 วินาที","เปรียบเทียบค่าที่แปลงเป็นหน่วยเดียวกัน 4,380 วินาที น้อยที่สุด"],"result":"ตัวเลือก 2 • เมฆ 73 นาที","answer":2,"weight":6500,"table":null},{"n":11,"t":"จากแบบรูปของจำนวน 9, 15, 21, 27, 33, … ข้อใดสรุปถูกต้อง","opts":["จำนวนที่ 12 คือ 81","จำนวนที่ 9 มากกว่าจำนวนที่ 6 อยู่ 24","จำนวนที่ 7 คือ 51","จำนวน 63 เป็นจำนวนที่ 10"],"hint":"จากจำนวนแรกถึงจำนวนที่ n ต้องเพิ่มกี่ช่วง จึงจะตรวจได้ทีละข้อความ","steps":["หาผลต่างของจำนวนที่อยู่ติดกัน 15 − 9 = 6","จำนวนที่ n หาได้จากจำนวนแรกบวกผลต่างตามจำนวนช่วง 9 + (n − 1) × 6","ตรวจจำนวนที่ 10 9 + (10 − 1) × 6 = 63"],"result":"ตัวเลือก 4 • จำนวน 63 เป็นจำนวนที่ 10","answer":4,"weight":6500,"table":null},{"n":12,"t":"นักเรียนบันทึกจำนวนต้นไม้ในแปลงสองแปลงในแต่ละสัปดาห์ จากตาราง ถ้าจำนวนเปลี่ยนแปลงคงที่ทุกสัปดาห์ ใน สัปดาห์ที่ 9 แปลง ก จะมีต้นไม้กี่ต้น","opts":[],"hint":"จากลำดับที่ 1 ถึงลำดับที่ถาม มีกี่ช่วงที่จำนวนเปลี่ยนแปลง","steps":["นับจำนวนช่วงจากลำดับที่ 1 ไปยังลำดับที่ถาม 9 − 1 = 8 ช่วง","แปลง ก เพิ่มทีละ 8 ต้น 13 + 8 × 8 = 77 ต้น"],"result":"77 • ระบาย 077","answer":77,"weight":7125,"table":[["สัปดาห์ที่","1","2","3","4","…"],["แปลง ก (ต้น)","13","21","29","37","…"],["แปลง ข (ต้น)","100","94","88","82","…"]]},{"n":13,"t":"เดิมมีลูกบอลอยู่ในตะกร้าจำนวนหนึ่ง โอมใส่ลูกบอลเพิ่มครั้งละเท่า ๆ กัน หลังใส่ครั้งที่ 4 มี 35 ลูก ครั้งที่ 5 มี 41 ลูก และครั้งที่ 6 มี 47 ลูก ก่อนใส่ครั้งแรกมีลูกบอลกี่ลูก","opts":[],"hint":"ก่อนเติมครั้งแรกคือครั้งที่ 0 ต้องย้อนจากจุดที่ทราบกี่ครั้ง","steps":["หาจำนวนที่เติมแต่ละครั้ง 41 − 35 = 6 ลูก","ย้อนกลับจากหลังเติมครั้งที่ 4 ถึงก่อนครั้งแรก 35 − 4 × 6 = 11 ลูก"],"result":"11 • ระบาย 011","answer":11,"weight":7125,"table":null},{"n":14,"t":"ครอบครัวของมินออกจากบ้านเวลา 07.15 น. ใช้เวลาเดินทางไปถึงโรงละคร 1 ชั่วโมง 35 นาที ถ้าการแสดงเริ่มเวลา 09.45 น. จะไปถึงโรงละครก่อนเวลาเริ่มการแสดงกี่นาที","opts":[],"hint":"ต้องหาเวลาที่ไปถึงจริงก่อน แล้วค่อยเปรียบเทียบกับเวลาเริ่ม","steps":["หาเวลาที่เดินทางไปถึง 07.15 น. + 1 ชั่วโมง 35 นาที = 08.50 น.","หาเวลาที่ไปถึงก่อนเวลานัด 09.45 น. − 08.50 น. = 55 นาที"],"result":"55 • ระบาย 055","answer":55,"weight":7125,"table":null},{"n":15,"t":"ต้นและตาลออกเดินทางไปสถานที่เดียวกันพร้อมกันเวลา 08.50 น. โดยต้นถึงเวลา 11.15 น. ส่วนตาลถึงเวลา 12.23 น. ตาลใช้เวลาเดินทางมากกว่าต้นกี่นาที","opts":[],"hint":"เวลาออกเดินทางตรงกัน ให้เปรียบเทียบระยะเวลาเดินทางของทั้งสองคน","steps":["หาเวลาที่ต้นใช้เดินทาง 11.15 น. − 08.50 น. = 2 ชั่วโมง 25 นาที = 145 นาที","หาเวลาที่ตาลใช้เดินทาง 12.23 น. − 08.50 น. = 3 ชั่วโมง 33 นาที = 213 นาที","เปรียบเทียบเวลาที่ใช้เดินทาง 213 − 145 = 68 นาที = 1 ชั่วโมง 8 นาที"],"result":"68 • ระบาย 068","answer":68,"weight":7125,"table":null}],"students":[{"no":1,"name":"เด็กชายพิทักษ์ชัย วิลัยรัมย์","a":[2,4,4,3,4,2,2,1,3,1,2,77,123,35,138],"absent":false},{"no":2,"name":"เด็กชายจิรภาส เหล่าดี","a":[3,1,4,4,1,3,4,4,3,3,4,77,17,55,108],"absent":false},{"no":3,"name":"เด็กชายเจษฎา แสนกล้า","a":[3,3,1,4,4,1,4,2,3,1,2,276,7,5,2],"absent":false},{"no":4,"name":"เด็กชายชญานนท์ ทิสารัมย์","a":[3,4,3,1,2,4,2,1,4,4,1,9,604,135,800],"absent":false},{"no":5,"name":"เด็กชายธนภัทร จันครบ","a":[3,1,4,2,2,1,4,1,4,2,2,72,16,75,45],"absent":false},{"no":6,"name":"เด็กชายธีรเดช เอมมะ","a":[2,4,4,1,2,1,3,3,3,4,3,35,15,24,112],"absent":false},{"no":7,"name":"เด็กชายธีรเมธ ครองดี","a":[2,4,3,3,1,4,4,2,3,1,4,82,84,30,50],"absent":false},{"no":8,"name":"เด็กชายธีรศักดิ์ นาราเศรษฐกุล","a":[1,4,2,1,3,3,1,1,1,4,4,11,250,159,10],"absent":false},{"no":9,"name":"เด็กชายปวีร์ ทุพรม","a":[1,2,3,4,2,3,3,2,4,1,2,4578,834,744,140],"absent":false},{"no":10,"name":"เด็กชายวัชริศ พูนมั่น","a":[3,1,1,2,2,3,4,1,2,4,4,77,17,115,68],"absent":false},{"no":11,"name":"เด็กชายอติคุณ แซ่ไล้","a":[3,1,3,1,3,4,2,1,4,2,2,379,417,439,115],"absent":false},{"no":12,"name":"เด็กชายอดิศร ดวงสีดา","a":[3,1,4,1,2,1,4,3,3,4,2,143,435,35,95],"absent":false},{"no":13,"name":"เด็กหญิงขวัญจิรา คงไทย","a":[1,1,3,1,3,3,4,1,4,2,2,44,49,50,38],"absent":false},{"no":14,"name":"เด็กหญิงพรวดี เสาสูง","a":[1,1,1,2,1,3,4,4,4,2,4,77,17,55,68],"absent":false},{"no":15,"name":"เด็กหญิงพลอยไพลิน โสภางาม","a":[2,4,3,2,1,3,4,1,3,2,4,15,17,105,68],"absent":false},{"no":16,"name":"เด็กหญิงพัชริดา คำพุฒ","a":[2,1,4,2,3,3,3,4,4,1,4,65,11,55,68],"absent":false},{"no":17,"name":"เด็กหญิงกัญวรา แซ่ไล้","a":[3,2,4,2,1,3,2,3,4,1,4,65,11,55,68],"absent":false},{"no":18,"name":"เด็กหญิงสิรินดา ขอชนะ","a":[2,2,2,2,1,3,1,4,4,1,4,15,11,55,68],"absent":false},{"no":19,"name":"เด็กหญิงอนุชสรา เฉลียวพรหม","a":[3,4,3,2,2,3,1,1,3,4,4,77,29,55,68],"absent":false},{"no":20,"name":"เด็กหญิงกมลพรรณ ยงทวี","a":[3,1,null,1,3,3,4,1,3,2,2,77,14,55,128],"absent":false},{"no":21,"name":"เด็กหญิงปนัดดา จันทร์ทอง","a":[1,3,4,2,3,4,4,1,4,3,2,26,17,50,30],"absent":false}]}</script>
+<script id="data" type="application/json">{"questions":[{"text":"ร้านค้าซื้อเสื้อ 120 ตัว ราคาทุนตัวละ 60 บาท อัตราส่วนราคาทุนต่อราคาขายเป็น 20 : 29 ถ้าขายเสื้อหมด ร้านค้าจะได้กำไรร้อยละเท่าใด","options":["15","115","45","145"],"key":3,"points":6.5,"steps":["หาผลต่างระหว่างจำนวนส่วนของราคาขายกับราคาทุน 29 − 20 = 9 ส่วน","คิดกำไรเป็นร้อยละ โดยให้ราคาทุนเป็น 100% 9 × 100 ÷ 20 = 45"]},{"text":"แม่ซื้อจักรยานโดยได้ส่วนลด 12% จากราคาที่ติดป้ายไว้ ซึ่งคิดเป็นเงินส่วนลด 360 บาท จักรยานติดราคาไว้กี่บาท","options":["3,000","1,500","2,640","6,000"],"key":1,"points":6.5,"steps":["ทุก 100 บาทของราคาป้าย ลด 12 บาท จึงจ่าย 88 บาท","ส่วนลด 12 ส่วน เท่ากับ 360 บาท หาราคาหนึ่งส่วน 360 ÷ 12 = 30 บาท","หาราคาป้ายซึ่งเป็น 100 ส่วน 360 × 100 ÷ 12 = 3,000 บาท"]},{"text":"ป่านซื้อกระเป๋าโดยได้ส่วนลด 36% จากราคาป้าย 3,200 บาท แล้วนำไปขายต่อในราคา 3,200 บาท ป่านจะได้กำไรร้อยละเท่าใด","options":["36","156.25","64","56.25"],"key":4,"points":6.5,"steps":["ทุก 100 บาทของราคาป้าย ลด 36 บาท จึงจ่าย 64 บาท","หาราคาที่ซื้อได้จริงหลังลดราคา 3,200 × 64 ÷ 100 = 2,048 บาท","หากำไรเมื่อขายในราคาเดิม 3,200 − 2,048 = 1,152 บาท","คิดกำไรเทียบกับราคาที่ซื้อจริง 1,152 × 100 ÷ 2,048 = 56.25"]},{"text":"นทีขี่จักรยานได้ระยะทาง 48 กิโลเมตร คิดเป็น 40% ของระยะทางทั้งหมดที่ต้องการจะขี่ นทีต้องการขี่จักรยานทั้งหมดกี่กิโลเมตร","options":["100","120","240","480"],"key":2,"points":6.5,"steps":["จำนวนทั้งหมดแทนด้วย 100 ส่วน นำจำนวนที่รู้หารด้วยจำนวนส่วนที่ตรงกัน แล้วคูณ 100","ปริมาณ 48 กิโลเมตร ตรงกับ 40 ส่วนจาก 100 ส่วน 48 × 100 ÷ 40 = 120 กิโลเมตร"]},{"text":"ร้านค้าตั้งราคาขายรองเท้าไว้ 840 บาท ซึ่งจะได้กำไร 40% ถ้าขายรองเท้าให้ลูกค้าในราคา 720 บาท ร้านค้ายังได้กำไรร้อยละเท่าใด","options":["20","40","120","10"],"key":1,"points":6.5,"steps":["ถ้าทุน 100 บาท จะตั้งราคา 100 + 40 = 140 บาท","ราคาที่ตั้งไว้เท่ากับทุนบวกกำไรเดิม จึงย้อนหาราคาทุน 840 × 100 ÷ 140 = 600 บาท","หากำไรจากราคาขายจริง 720 − 600 = 120 บาท","หากำไรร้อยละเทียบกับทุนเดิม 120 × 100 ÷ 600 = 20"]},{"text":"นิดซื้อนาฬิกาโดยได้ส่วนลด 20% จากราคาป้าย แล้วนำไปขายต่อในราคา 672 บาท ซึ่งเป็นราคาที่ได้กำไร 20% นาฬิกาเรือนนี้มีราคาป้ายกี่บาท","options":["560","840","700","672"],"key":3,"points":6.5,"steps":["ซื้อมาในราคา 80% ของป้าย แล้วขายต่อที่ 120% ของเงินที่จ่ายจริง","ราคาขายต่อคิดจากราคาทุน จึงย้อนหาทุนที่ซื้อจริง 672 × 100 ÷ 120 = 560 บาท","ทุนที่ซื้อจริงเป็นราคาหลังลด จึงย้อนหาราคาป้าย 560 × 100 ÷ 80 = 700 บาท"]},{"text":"ร้านขายโคมไฟราคา 360 บาท ขาดทุน 10% หากต้องการกำไร 15% จากทุนเดิม ควรขายโคมไฟกี่บาท","options":["400","414","450","460"],"key":4,"points":6.5,"steps":["ขายขาดทุน 10% จึงได้รับ 90% ของทุน 360 × 100 ÷ 90 = 400 บาท","ต้องขายที่ 115% ของทุน 400 × 115 ÷ 100 = 460 บาท"]},{"text":"ดาอ่านหนังสือไปแล้ว 72 หน้า คิดเป็น 40% ของจำนวนหน้าทั้งหมด ดายังไม่ได้อ่านหนังสืออีกกี่หน้า","options":["180","108","72","90"],"key":2,"points":6.5,"steps":["ปริมาณ 72 หน้า ตรงกับ 40 ส่วนจาก 100 ส่วน 72 × 100 ÷ 40 = 180 หน้า","หาปริมาณที่ยังเหลือ 180 − 72 = 108 หน้า"]},{"text":"แก้วซื้อหูฟังโดยได้ส่วนลด 40% จากราคาป้าย แล้วขายต่อในราคา 858 บาท ซึ่งเป็นราคาที่แก้วได้กำไร 30% หูฟังนี้มีราคาป้ายกี่บาท","options":["660","1,430","1,100","924"],"key":3,"points":6.5,"steps":["ซื้อมาในราคา 60% ของป้าย แล้วขายต่อที่ 130% ของเงินที่จ่ายจริง","ราคาขายต่อคิดจากราคาทุน จึงย้อนหาทุนที่ซื้อจริง 858 × 100 ÷ 130 = 660 บาท","ทุนที่ซื้อจริงเป็นราคาหลังลด จึงย้อนหาราคาป้าย 660 × 100 ÷ 60 = 1,100 บาท"]},{"text":"พ่อซื้อรองเท้าโดยได้ส่วนลด 15% จากราคาป้าย จ่ายเงินไป 1,020 บาท พ่อได้รับส่วนลดกี่บาท","options":["153","1,200","102","180"],"key":4,"points":6.5,"steps":["ทุก 100 บาทของราคาป้าย ลด 15 บาท จึงจ่าย 85 บาท","ย้อนราคาป้ายจากราคาที่จ่ายหลังลด 1,020 × 100 ÷ 85 = 1,200 บาท","หาจำนวนเงินส่วนลด 1,200 − 1,020 = 180 บาท"]},{"text":"ร้านค้าตั้งราคาขายเสื้อกันหนาวไว้ 2,400 บาท ซึ่งจะได้กำไร 20% หากต้องการขายโดยได้กำไร 8% ร้านค้าต้องลดจากราคาที่ตั้งไว้กี่บาท","options":["240","288","160","400"],"key":1,"points":6.5,"steps":["ถ้าทุน 100 บาท จะตั้งราคา 100 + 20 = 120 บาท","ย้อนหาราคาทุนจากราคาที่ตั้งไว้ 2,400 × 100 ÷ 120 = 2,000 บาท","หาราคาขายใหม่ตามกำไรที่ต้องการ 2,000 × 108 ÷ 100 = 2,160 บาท","หาส่วนต่างของราคาที่ตั้งไว้กับราคาขายใหม่ 2,400 − 2,160 = 240 บาท"]},{"text":"อ้อมซื้อกระเป๋าโดยได้ส่วนลด 50% จากราคาป้าย 2,400 บาท ถ้านำไปขายต่อในราคา 2,400 บาท อ้อมจะได้กำไรร้อยละเท่าใด","options":null,"key":100,"points":7.125,"steps":["ทุก 100 บาทของราคาป้าย ลด 50 บาท จึงจ่าย 50 บาท","หาราคาที่ซื้อได้จริงหลังลดราคา 2,400 × 50 ÷ 100 = 1,200 บาท","หากำไรเมื่อขายในราคาเดิม 2,400 − 1,200 = 1,200 บาท","คิดกำไรเทียบกับราคาที่ซื้อจริง 1,200 × 100 ÷ 1,200 = 100"]},{"text":"ร้านค้าตั้งราคาขายโคมไฟไว้ 560 บาท ซึ่งจะได้กำไร 40% ถ้าขายโคมไฟในราคา 540 บาท ร้านค้ายังได้กำไรร้อยละเท่าใด","options":null,"key":35,"points":7.125,"steps":["ถ้าทุน 100 บาท จะตั้งราคา 100 + 40 = 140 บาท","ราคาที่ตั้งไว้เท่ากับทุนบวกกำไรเดิม จึงย้อนหาราคาทุน 560 × 100 ÷ 140 = 400 บาท","หากำไรจากราคาขายจริง 540 − 400 = 140 บาท","หากำไรร้อยละเทียบกับทุนเดิม 140 × 100 ÷ 400 = 35"]},{"text":"แพรซื้อนาฬิกาโดยได้ส่วนลด 40% จากราคาป้าย แล้วขายต่อในราคา 375 บาท ซึ่งเป็นราคาที่ได้กำไร 25% นาฬิกาเรือนนี้มีราคาป้ายกี่บาท","options":null,"key":500,"points":7.125,"steps":["ซื้อมาในราคา 60% ของป้าย แล้วขายต่อที่ 125% ของเงินที่จ่ายจริง","ราคาขายต่อคิดจากราคาทุน จึงย้อนหาทุนที่ซื้อจริง 375 × 100 ÷ 125 = 300 บาท","ทุนที่ซื้อจริงเป็นราคาหลังลด จึงย้อนหาราคาป้าย 300 × 100 ÷ 60 = 500 บาท"]},{"text":"ตั้มเดินทางได้ระยะทาง 66 กิโลเมตร คิดเป็น 30% ของระยะทางทั้งหมด ตั้มต้องเดินทางทั้งหมดกี่กิโลเมตร","options":null,"key":220,"points":7.125,"steps":["จำนวนทั้งหมดแทนด้วย 100 ส่วน นำจำนวนที่รู้หารด้วยจำนวนส่วนที่ตรงกัน แล้วคูณ 100","ปริมาณ 66 กิโลเมตร ตรงกับ 30 ส่วนจาก 100 ส่วน 66 × 100 ÷ 30 = 220 กิโลเมตร"]}],"students":[{"name":"เด็กชายพิทักษ์ชัย วิลัยรัมย์","answers":[null,null,null,null,null,null,null,null,null,null,null,null,null,null,null],"absent":true,"mc":0,"written":0,"total":0},{"name":"เด็กชายจิรภาส เหล่าดี","answers":[3,1,4,2,3,3,3,1,2,1,3,960,680,332,125],"absent":false,"mc":5,"written":0,"total":32.5},{"name":"เด็กชายเจษฎา แสนกล้า","answers":[1,2,1,3,2,2,3,2,2,4,2,50,720,50,36],"absent":false,"mc":2,"written":0,"total":13.0},{"name":"เด็กชายชญานนท์ ทิสารัมย์","answers":[1,1,3,2,4,3,3,1,4,2,2,9,501,340,296],"absent":false,"mc":3,"written":0,"total":19.5},{"name":"เด็กชายธนภัทร จันครบ","answers":[2,1,2,2,3,2,4,1,2,4,1,48,20,450,220],"absent":false,"mc":5,"written":1,"total":39.625},{"name":"เด็กชายธีรเดช เอมมะ","answers":[3,2,1,1,4,3,4,4,1,2,3,800,120,400,91],"absent":false,"mc":3,"written":0,"total":19.5},{"name":"เด็กชายธีรเมธ ครองดี","answers":[2,3,1,4,2,3,1,4,1,2,3,720,110,550,840],"absent":false,"mc":1,"written":0,"total":6.5},{"name":"เด็กชายธีรศักดิ์ นาราเศรษฐกุล","answers":[2,2,2,1,2,2,4,4,2,3,2,240,150,650,750],"absent":false,"mc":1,"written":0,"total":6.5},{"name":"เด็กชายปวีร์ ทุพรม","answers":[1,2,2,4,2,3,4,2,3,2,3,300,500,200,400],"absent":false,"mc":4,"written":0,"total":26.0},{"name":"เด็กชายวัชริศ พูนมั่น","answers":[1,1,2,2,3,2,1,2,1,1,4,70,108,600,231],"absent":false,"mc":3,"written":0,"total":19.5},{"name":"เด็กชายอติคุณ แซ่ไล้","answers":[2,1,1,2,3,1,4,1,2,4,2,140,160,720,10],"absent":false,"mc":4,"written":0,"total":26.0},{"name":"เด็กชายอดิศร ดวงสีดา","answers":[3,4,1,4,2,3,4,2,1,2,3,30,550,999,9],"absent":false,"mc":4,"written":0,"total":26.0},{"name":"เด็กหญิงขวัญจิรา คงไทย","answers":[3,2,1,4,3,1,2,4,4,1,2,39,3,400,480],"absent":false,"mc":1,"written":0,"total":6.5},{"name":"เด็กหญิงพรวดี เสาสูง","answers":[3,1,4,2,3,3,2,1,3,3,3,70,35,250,43],"absent":false,"mc":6,"written":1,"total":46.125},{"name":"เด็กหญิงพลอยไพลิน โสภางาม","answers":[3,1,4,2,4,4,3,3,3,4,1,70,350,235,34],"absent":false,"mc":7,"written":0,"total":45.5},{"name":"เด็กหญิงพัชริดา คำพุฒ","answers":[3,1,4,2,4,4,2,3,3,4,1,20,35,780,220],"absent":false,"mc":7,"written":2,"total":59.75},{"name":"เด็กหญิงกัญวรา แซ่ไล้","answers":[3,1,4,2,3,1,2,1,3,4,3,70,350,294,801],"absent":false,"mc":6,"written":0,"total":39.0},{"name":"เด็กหญิงสิรินดา ขอชนะ","answers":[3,1,4,2,3,1,2,3,3,4,1,20,350,50,120],"absent":false,"mc":7,"written":0,"total":45.5},{"name":"เด็กหญิงอนุชสรา เฉลียวพรหม","answers":[3,1,1,4,3,3,4,4,4,2,3,50,20,400,34],"absent":false,"mc":4,"written":0,"total":26.0},{"name":"เด็กหญิงกมลพรรณ ยงทวี","answers":[3,1,3,2,3,1,3,1,3,2,2,480,110,1500,220],"absent":false,"mc":4,"written":1,"total":33.125},{"name":"เด็กหญิงปนัดดา จันทร์ทอง","answers":[3,0,3,1,3,3,4,3,4,2,1,30,150,710,170],"absent":false,"mc":4,"written":0,"total":26.0}]}</script>
 <script>
 'use strict';
 const {questions,students}=JSON.parse(document.getElementById('data').textContent);
-const byId=id=>document.getElementById(id);
-const build=(tag,value='',className='')=>{
+const get=id=>document.getElementById(id);
+const element=(tag,text='',cls='')=>{
   const node=document.createElement(tag);
-  node.textContent=value;
-  if(className)node.className=className;
+  node.textContent=text;
+  if(cls)node.className=cls;
   return node;
 };
-const marks=student=>{
-  const correct=questions.map((q,i)=>student.a[i]===q.answer);
-  const choice=correct.slice(0,11).filter(Boolean).length;
-  const written=correct.slice(11).filter(Boolean).length;
-  const milli=questions.reduce((sum,q,i)=>sum+(correct[i]?q.weight:0),0);
-  return {choice,written,total:choice+written,score:(Math.round(milli/10)/100).toFixed(2)};
-};
-const search=byId('search');
-let active=null, filter='all', previousButton=null, lastScroll=0;
-function table(){
-  const query=search.value.trim().toLocaleLowerCase('th');
-  const filtered=students.filter(s=>s.name.toLocaleLowerCase('th').includes(query)||String(s.no)===query);
-  const tbody=byId('rows');
-  tbody.replaceChildren();
-  byId('count').textContent=filtered.length+' จาก '+students.length+' คน';
-  for(const s of filtered){
-    const tr=build('tr'), td=build('td'), button=build('button',s.name,'name');
-    button.type='button';button.dataset.no=s.no;
-    td.append(button);
-    if(s.absent)td.append(build('div','ขาดสอบ','absent'));
-    tr.append(td);
-    const m=marks(s);
-    for(const value of [m.choice,m.written,m.total,m.score])tr.append(build('td',s.absent?'–':String(value)));
-    tbody.append(tr);
-  }
-  if(!filtered.length){
-    const tr=build('tr'),td=build('td','ไม่พบชื่อหรือเลขที่ที่ค้นหา','empty');td.colSpan=5;tr.append(td);tbody.append(tr);
-  }
-}
-function answer(q,value){
-  if(value===null||value==='')return 'เว้นว่าง';
-  if(q.opts.length&&q.opts[value-1]!==undefined)return 'ตัวเลือก '+value+' · '+q.opts[value-1];
-  return String(value);
-}
-function addDataTable(article, rows) {
-  const panel=build('div','','data-panel');
-  const table=build('table','','data-table'), head=build('thead'), body=build('tbody');
-  rows.forEach((row,i)=>{
-    const tr=build('tr');
-    row.forEach((value,j)=>{
-      const c=build(i===0||j===0?'th':'td',value);
-      if(i===0||j===0)c.scope=i===0?'col':'row';
-      tr.append(c);
-    });
-    (i===0?head:body).append(tr);
+const format=new Intl.NumberFormat('th-TH',{maximumFractionDigits:3,minimumFractionDigits:2});
+const score=value=>format.format(value);
+let lastButton=null;
+function drawRoster(){
+  const term=get('search').value.trim().normalize('NFC');
+  const rows=students.filter(student=>student.name.normalize('NFC').includes(term)).map(student=>{
+    const row=element('tr');
+    const button=element('button',student.name,'student');
+    button.type='button';
+    button.onclick=()=>{lastButton=button;openReview(student);};
+    const name=element('td');
+    name.append(button);
+    row.append(name);
+    for(const value of student.absent?['–','–','–','ขาดสอบ']:[student.mc,student.written,student.mc+student.written,score(student.total)]){
+      row.append(element('td',String(value),'marks'));
+    }
+    return row;
   });
-  table.append(head,body);panel.append(table);article.append(panel);
+  if(!rows.length){
+    const row=element('tr'),cell=element('td','ไม่พบชื่อที่ค้นหา');
+    cell.colSpan=5;
+    row.append(cell);
+    rows.push(row);
+  }
+  get('roster').replaceChildren(...rows);
 }
-function questionCard(s,q,i,state){
-  const a=s.a[i], correct=state==='good';
-  const article=build('article','','question '+state);
-  article.id='q'+q.n;
-  const head=build('div','','qhead');
-  head.append(build('h3','ข้อ '+q.n+' · '+(q.opts.length?'เลือกตอบ':'เขียนตอบ')),
-    build('span',s.absent?'ขาดสอบ':correct?'✓ ถูก · '+(q.opts.length?'6.50':'7.125')+' คะแนน':a===null?'เว้นว่าง · 0 คะแนน':'✕ ผิด · 0 คะแนน','status '+state));
-  article.append(head,build('p',q.t,'stem'));
-  if(q.table)addDataTable(article,q.table);
-  if(q.opts.length){
-    const options=build('ul','','options');
-    q.opts.forEach((value,index)=>{
-      const n=index+1, expected=n===q.answer, selected=n===a;
-      const item=build('li',n+') '+value,'option'+(expected?' good':selected?' bad':''));
-      if(expected||selected)item.append(build('small',expected&&selected?'คำตอบที่ส่ง · ถูกต้อง':expected?'คำตอบที่ถูกต้อง':'คำตอบที่ส่ง'));
-      options.append(item);
+function showAnswer(question,answer){
+  if(answer===null)return 'เว้นว่าง';
+  if(!question.options)return String(answer);
+  const label=question.options[answer-1];
+  return label===undefined?String(answer):answer+'. '+label;
+}
+function makeCard(question,index,student){
+  const answer=student.answers[index];
+  const correct=!student.absent&&answer===question.key;
+  const status=student.absent?'ขาดสอบ':correct?'ถูก':answer===null?'เว้นว่าง':'ผิด';
+  const card=element('article','',student.absent?'card':correct?'card correct':'card wrong');
+  const header=element('div','','bar');
+  header.append(element('h3','ข้อ '+(index+1)),element('span',status,'tag'));
+  card.append(header,element('p',question.text,'prompt'));
+  if(question.options){
+    const choices=element('ol','','choices');
+    question.options.forEach((choice,i)=>{
+      const cls=i+1===question.key?'choice answer':i+1===answer?'choice incorrect':'choice';
+      choices.append(element('li',(i+1)+'. '+choice,cls));
     });
-    article.append(options);
+    card.append(choices);
   }
-  const answers=build('div','','answers');
-  const given=build('div'),key=build('div');
-  given.append(build('span','คำตอบของนักเรียน'),build('strong',s.absent?'ขาดสอบ':answer(q,a)));
-  key.append(build('span','คำตอบที่ถูกต้อง'),build('strong',answer(q,q.answer)));
-  answers.append(given,key);article.append(answers);
-  const details=build('details'), steps=build('ol');
-  for(const step of q.steps)steps.append(build('li',step));
-  details.append(build('summary','ดูแนวคิด'),build('p',q.hint),steps,build('p','ตอบ '+q.result));
-  article.append(details);
-  return article;
+  const compare=element('div','','comparison');
+  compare.append(
+    element('span','คำตอบของฉัน '+(student.absent?'–':showAnswer(question,answer))),
+    element('span','เฉลย '+showAnswer(question,question.key)),
+    element('span','คะแนน '+(student.absent?'–':String(correct?question.points:0))+' / '+question.points)
+  );
+  card.append(compare);
+  const details=element('details'), steps=element('ol');
+  for(const step of question.steps)steps.append(element('li',step));
+  details.append(element('summary','ดูแนวคิด'),steps);
+  card.append(details);
+  return card;
 }
-function renderQuestions(){
-  const target=byId('questions'), jump=byId('jump');
-  target.replaceChildren();jump.replaceChildren();
-  byId('filters').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===filter)));
-  questions.forEach((q,i)=>{
-    const state=active.absent?'none':active.a[i]===q.answer?'good':'bad';
-    if(filter!=='all'&&filter!==state)return;
-    const link=build('a',String(q.n),state);
-    link.href='#q'+q.n;
-    link.setAttribute('aria-label','ไปข้อ '+q.n+' '+(state==='good'?'ตอบถูก':state==='bad'?'ตอบผิดหรือเว้นว่าง':'ขาดสอบ'));
-    link.addEventListener('click',event=>{event.preventDefault();byId('q'+q.n)?.scrollIntoView();});
-    jump.append(link);target.append(questionCard(active,q,i,state));
-  });
-  if(!target.childElementCount)target.append(build('p','ไม่มีข้อสอบที่ตรงกับตัวกรองนี้','muted'));
+function openReview(student){
+  get('person').textContent=student.name;
+  get('overview').textContent=student.absent?'ขาดสอบ · ยังเปิดดูโจทย์และแนวคิดได้':
+    'ข้อกาถูก '+student.mc+'/11 · ข้อเขียนถูก '+student.written+'/4 · รวม '+score(student.total)+' / 100 คะแนน';
+  get('cards').replaceChildren(...questions.map((question,index)=>makeCard(question,index,student)));
+  get('home').hidden=true;
+  get('review').hidden=false;
+  get('person').focus();
+  window.scrollTo(0,0);
 }
-function openStudent(student,button){
-  active=student;filter='all';previousButton=button;lastScroll=window.scrollY;
-  byId('class-view').hidden=true;byId('review-view').hidden=false;
-  byId('student-no').textContent='เลขที่ '+student.no+(student.absent?' · ขาดสอบ':'');
-  byId('student-title').textContent=student.name;
-  const m=marks(student), metrics=byId('metrics');
-  metrics.replaceChildren();
-  for(const [label,value] of [['ข้อกาถูก',m.choice+' / 11'],['ข้อเขียนถูก',m.written+' / 4'],['รวมถูก',m.total+' / 15'],['คะแนน',m.score+' / 100']]){
-    const box=build('div',label,'metric');box.append(build('b',student.absent?'–':value));metrics.append(box);
-  }
-  byId('filters').hidden=student.absent;
-  renderQuestions();window.scrollTo(0,0);byId('student-title').focus({preventScroll:true});
+function showHome(){
+  get('review').hidden=true;
+  get('home').hidden=false;
+  lastButton?.focus();
 }
-search.addEventListener('input',table);
-byId('rows').addEventListener('click',event=>{
-  const button=event.target.closest('button[data-no]');
-  if(button){const student=students.find(x=>x.no===Number(button.dataset.no));if(student)openStudent(student,button);}
-});
-byId('filters').addEventListener('click',event=>{
-  const button=event.target.closest('button[data-filter]');
-  if(button&&active){filter=button.dataset.filter;renderQuestions();}
-});
-byId('back').addEventListener('click',()=>{
-  byId('class-view').hidden=false;byId('review-view').hidden=true;
-  window.scrollTo(0,lastScroll);previousButton?.focus({preventScroll:true});active=null;
-});
-table();
+get('back').onclick=showHome;
+get('search').addEventListener('input',drawRoster);
+drawRoster();
 </script>
 </body>
 </html>
